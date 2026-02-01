@@ -1,0 +1,23 @@
+{
+  "name": "gtm-strategy-dtc-supplements",
+  "version": "1.0.0",
+  "description": "Go-To-Market Strategy for a DTC Supplement Brand with minimal ad budget",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}
